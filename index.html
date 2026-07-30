@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Check Lista Wewnętrzna – Five o'Clock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>CHECK LISTA WEWNĘTRZNA</h1>
+    <p class="subtitle">Five o'Clock – Salon Herbaty i Kawy</p>
+  </header>
+
+  <form id="checklistForm">
+    <section class="meta">
+      <div class="meta-row">
+        <label>Data: <input type="date" id="data" required></label>
+        <label>Salon: <input type="text" id="salon" placeholder="np. Warszawa Mokotów" required></label>
+      </div>
+      <div class="meta-row">
+        <label>Wypełnił/a: <input type="text" id="wypelnil" placeholder="Imię i nazwisko" required></label>
+        <label>Zmiana: <select id="zmiana"><option value="rano">Rano</option><option value="popoludnie">Popołudnie</option><option value="caly">Cały dzień</option></select></label>
+      </div>
+    </section>
+
+    <section class="check-section" data-section="1">
+      <h2><span class="nr">1</span> OTWARCIE – czynności poranne</h2>
+      <label class="task"><input type="checkbox" class="cb"> Włączyć bezpieczniki, światło (włączniki pod lustrem), światło w witrynie</label>
+      <label class="task"><input type="checkbox" class="cb"> Włączyć klimatyzację (Mode → Cool → Fan)</label>
+      <label class="task"><input type="checkbox" class="cb"> Włączyć komputer, kasę fiskalną, wagę, drukarkę</label>
+      <label class="task"><input type="checkbox" class="cb"> Wysłać na Slack #five-pos-paragony: „KASA GOTOWA"</label>
+      <label class="task"><input type="checkbox" class="cb"> Przeliczyć kasę (stan początkowy ~300 zł)</label>
+      <label class="task"><input type="checkbox" class="cb"> Wypełnić i wysłać Raport Dzienny (skan na @Księgowość @Sprzedaż)</label>
+      <label class="task"><input type="checkbox" class="cb"> Uzupełnić Raport Kasowy i schować dokumenty do zielonej teczki</label>
+      <label class="task"><input type="checkbox" class="cb"> Uzupełnić Raporty: Sprzedaży, Kasjera, Godzinowy</label>
+      <label class="task"><input type="checkbox" class="cb"> Odłożyć utarg z poprzedniego dnia do kasetki</label>
+      <label class="task"><input type="checkbox" class="cb"> Zaparzyć degustację dla klientów, przygotować próbniki</label>
+      <label class="task"><input type="checkbox" class="cb"> Sprawdzić skrzynkę mailową / Slack / ConnectTeam</label>
+      <label class="task"><input type="checkbox" class="cb"> Umyć podłogę (mop)</label>
+    </section>
+
+    <section class="check-section" data-section="2">
+      <h2><span class="nr">2</span> W CIĄGU DNIA</h2>
+      <label class="task"><input type="checkbox" class="cb"> Obsługa klienta – <strong>PRIORYTET nr 1</strong></label>
+      <label class="task"><input type="checkbox" class="cb"> Dosypywanie herbat i kaw do puszek/słojów</label>
+      <label class="task"><input type="checkbox" class="cb"> Uzupełnianie wystawek, prezentów, celofanek</label>
+      <label class="task"><input type="checkbox" class="cb"> Dokładanie klipsów, torebek, akcesoriów</label>
+      <label class="task"><input type="checkbox" class="cb"> Sprawdzanie wiadomości (mail, Slack, ConnectTeam)</label>
+      <label class="task"><input type="checkbox" class="cb"> Ścieranie kurzu z powierzchni szklanych, półek, lamp</label>
+      <label class="task"><input type="checkbox" class="cb"> Degustacja – zapoznanie się z nowościami, szkolenie</label>
+      <label class="task"><input type="checkbox" class="cb"> Dbanie o czystość lady, podłogi, wagi na bieżąco</label>
+      <label class="task"><input type="checkbox" class="cb"> Mycie zlewu na zapleczu (przy drugiej osobie na zmianie)</label>
+    </section>
+
+    <section class="check-section" data-section="3">
+      <h2><span class="nr">3</span> ZAMKNIĘCIE – czynności wieczorne</h2>
+      <label class="task"><input type="checkbox" class="cb"> Przetrzeć blaty, ladę, wagę, młynki kawowe</label>
+      <label class="task"><input type="checkbox" class="cb"> Umyć dzbanek do degustacji, przetrzeć stolik degustacyjny</label>
+      <label class="task"><input type="checkbox" class="cb"> Zsypać próbniczki</label>
+      <label class="task"><input type="checkbox" class="cb"> Wyrównać puszki/słoje do jednej linii, uzupełnić braki na półkach</label>
+      <label class="task"><input type="checkbox" class="cb"> Wymienić worki na śmieci (jeśli pełne; bezwzględnie w sobotę/niedzielę)</label>
+      <label class="task"><input type="checkbox" class="cb"> Zamieść / umyć podłogę</label>
+      <label class="task"><input type="checkbox" class="cb"> Zrobić raporty na kasie + zamknąć dzień na terminalu</label>
+      <label class="task"><input type="checkbox" class="cb"> Uzupełnić wodę w filtrze</label>
+      <label class="task"><input type="checkbox" class="cb"> Odkazić blaty i sprzęty robocze</label>
+      <label class="task"><input type="checkbox" class="cb"> Wyłączyć: wagę, kasę, komputer, drukarkę, klimatyzację, światła</label>
+      <label class="task"><input type="checkbox" class="cb"> Zebrać wszystkie dokumenty w jednym miejscu na ladzie technicznej</label>
+    </section>
+
+    <section class="check-section" data-section="4">
+      <h2><span class="nr">4</span> TYGODNIOWY HARMONOGRAM SPRZĄTANIA</h2>
+
+      <h3>PONIEDZIAŁEK</h3>
+      <label class="task"><input type="checkbox" class="cb"> Odkurzanie sklepu i fotela przed otwarciem</label>
+      <label class="task"><input type="checkbox" class="cb"> Przetarcie lad, prezentów, słojów akcyjnych z kurzu</label>
+      <label class="task"><input type="checkbox" class="cb"> Wytarcie kącika z zegarem – witryna główna</label>
+      <label class="task"><input type="checkbox" class="cb"> Domówienie techniczne (druk + mail)</label>
+      <label class="task"><input type="checkbox" class="cb"> Porządek na ladzie technicznej, w szufladach</label>
+      <label class="task"><input type="checkbox" class="cb"> Umycie parapetu od wewnątrz</label>
+      <label class="task"><input type="checkbox" class="cb"> Dostawa – rozpakowanie, ułożenie</label>
+
+      <h3>WTOREK</h3>
+      <label class="task"><input type="checkbox" class="cb"> Odkurzanie sklepu i fotela przed otwarciem</label>
+      <label class="task"><input type="checkbox" class="cb"> Przetarcie lad, prezentów, słojów akcyjnych z kurzu</label>
+      <label class="task"><input type="checkbox" class="cb"> Spacer po sklepie (latarnia, ramy, wózek, kominek, listwy, białe skrzynki)</label>
+      <label class="task"><input type="checkbox" class="cb"> Wytarcie półek szklanych i porcelany z kurzu</label>
+      <label class="task"><input type="checkbox" class="cb"> Zaplecze: biurko, zlew, suszarka, regał, strefa czajnika, drukarka</label>
+
+      <h3>ŚRODA</h3>
+      <label class="task"><input type="checkbox" class="cb"> Odkurzanie sklepu i fotela przed otwarciem</label>
+      <label class="task"><input type="checkbox" class="cb"> Przetarcie lad, prezentów, słojów akcyjnych z kurzu</label>
+      <label class="task"><input type="checkbox" class="cb"> Wytarcie kącika z zegarem – witryna główna</label>
+      <label class="task"><input type="checkbox" class="cb"> Czyszczenie zielonych puszek</label>
+      <label class="task"><input type="checkbox" class="cb"> Sprzątnięcie kąta kawowego + przetarcie silosów i półek</label>
+      <label class="task"><input type="checkbox" class="cb"> Dosypanie kaw/herbat przed dostawą (popołudnie)</label>
+
+      <h3>CZWARTEK</h3>
+      <label class="task"><input type="checkbox" class="cb"> Odkurzanie sklepu i fotela przed otwarciem</label>
+      <label class="task"><input type="checkbox" class="cb"> Przetarcie lad, prezentów, słojów akcyjnych z kurzu</label>
+      <label class="task"><input type="checkbox" class="cb"> Odkurzanie szuflad (torebki herbaciane, pod wagami)</label>
+      <label class="task"><input type="checkbox" class="cb"> Przetarcie szyb gablot + półek szklanych w gablotach</label>
+      <label class="task"><input type="checkbox" class="cb"> Wytarcie z kurzu wszystkich lamp i relingów</label>
+      <label class="task"><input type="checkbox" class="cb"> Umycie parapetu wewnętrznego</label>
+
+      <h3>PIĄTEK</h3>
+      <label class="task"><input type="checkbox" class="cb"> Odkurzanie sklepu i fotela przed otwarciem</label>
+      <label class="task"><input type="checkbox" class="cb"> Przetarcie lad, prezentów, słojów akcyjnych z kurzu</label>
+      <label class="task"><input type="checkbox" class="cb"> Wytarcie kącika z zegarem – witryna główna</label>
+      <label class="task"><input type="checkbox" class="cb"> Umycie stojaków na ladzie</label>
+      <label class="task"><input type="checkbox" class="cb"> Wytarcie półek szklanych, porcelany, pustych puszek</label>
+      <label class="task"><input type="checkbox" class="cb"> Przetarcie wystawki zaparzaczy</label>
+
+      <h3>SOBOTA</h3>
+      <label class="task"><input type="checkbox" class="cb"> Odkurzanie sklepu i fotela przed otwarciem</label>
+      <label class="task"><input type="checkbox" class="cb"> Przetarcie lad, prezentów, słojów akcyjnych z kurzu</label>
+      <label class="task"><input type="checkbox" class="cb"> Dosypanie kaw i herbat poza puszkami/słojami</label>
+      <label class="task"><input type="checkbox" class="cb"> Dołożenie porcelany z zaplecza</label>
+      <label class="task"><input type="checkbox" class="cb"> Wieczorem: RT, mycie łyżek/miski, przetarcie wnętrza młynków</label>
+      <label class="task"><input type="checkbox" class="cb"> Wyniesienie śmieci</label>
+    </section>
+
+    <section class="check-section" data-section="5">
+      <h2><span class="nr">5</span> CZYNNOŚCI OKRESOWE</h2>
+      <h3>Co 2 dni</h3>
+      <label class="task"><input type="checkbox" class="cb"> Mycie zlewu + blat na zapleczu + ułożenie półek</label>
+      <label class="task"><input type="checkbox" class="cb"> Mycie stolika degustacyjnego</label>
+
+      <h3>Raz w tygodniu</h3>
+      <label class="task"><input type="checkbox" class="cb"> Wystawa główna – witryna (przy klasykach)</label>
+      <label class="task"><input type="checkbox" class="cb"> Półki szklane wokół KIST</label>
+      <label class="task"><input type="checkbox" class="cb"> Regał kawowy + silosy + akcesoria kawowe</label>
+      <label class="task"><input type="checkbox" class="cb"> Beczki kawowe + witryna kawowa</label>
+      <label class="task"><input type="checkbox" class="cb"> Lampy i relingi</label>
+      <label class="task"><input type="checkbox" class="cb"> Witryna lewa i prawa – porcelana</label>
+      <label class="task"><input type="checkbox" class="cb"> Lada z prezentami (uzupełnienie + jakość celofanu)</label>
+      <label class="task"><input type="checkbox" class="cb"> Stojaki metalowe akcyjne (kurz)</label>
+      <label class="task"><input type="checkbox" class="cb"> Gzymsy na zewnątrz sklepu</label>
+      <label class="task"><input type="checkbox" class="cb"> Kisty nad degustacją</label>
+      <label class="task"><input type="checkbox" class="cb"> Sprawdzenie tabeli dat ważności produktów</label>
+
+      <h3>Raz w miesiącu</h3>
+      <label class="task"><input type="checkbox" class="cb"> Sprawdzenie dat ważności (pierwszy wtorek miesiąca)</label>
+      <label class="task"><input type="checkbox" class="cb"> Spisanie degustacji do arkusza w chmurze</label>
+      <label class="task"><input type="checkbox" class="cb"> Przegląd i porządkowanie dokumentów (stare raporty – zostawić bieżący miesiąc)</label>
+      <label class="task"><input type="checkbox" class="cb"> Zamówienie techniczne + ewentualne domówienia</label>
+      <label class="task"><input type="checkbox" class="cb"> Sprawdzenie stanu prezentów, dorobienie braków</label>
+      <label class="task"><input type="checkbox" class="cb"> Uzupełnienie etykiet technicznych (puszki/silosy)</label>
+    </section>
+
+    <section class="check-section extra" data-section="6">
+      <h2><span class="nr">6</span> UWAGI / ZADANIA DODATKOWE</h2>
+      <div id="extraTasks">
+        <div class="extra-row">
+          <input type="text" placeholder="Treść zadania" class="extra-text">
+          <input type="text" placeholder="Osoba" class="extra-person">
+          <select class="extra-status"><option value="">☐</option><option value="done">☑</option></select>
+          <button type="button" class="remove-btn" onclick="this.parentElement.remove()">✕</button>
+        </div>
+      </div>
+      <button type="button" class="add-btn" onclick="addExtraRow()">+ Dodaj zadanie</button>
+    </section>
+
+    <section class="summary">
+      <h2>Podsumowanie</h2>
+      <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+      <p>Wykonano: <span id="doneCount">0</span> / <span id="totalCount">0</span></p>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="btn-primary" onclick="printForm()">Drukuj / PDF</button>
+      <button type="button" class="btn-secondary" onclick="resetForm()">Resetuj</button>
+      <button type="button" class="btn-outline" onclick="saveState()">Zapisz stan</button>
+    </div>
+  </form>
+
+  <footer>
+    <p>Five o'Clock – CHECK LISTA WEWNĘTRZNA v1.0 | opracowano: 07.2026</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
